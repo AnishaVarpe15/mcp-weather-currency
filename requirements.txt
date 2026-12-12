@@ -1,0 +1,7 @@
+mcp
+langchain
+langchain-openai
+langchain-mcp-adapters
+openai
+python-dotenv
+requests
