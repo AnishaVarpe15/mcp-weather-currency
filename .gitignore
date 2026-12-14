@@ -2,3 +2,7 @@
 venv/
 __pycache__/
 .ipynb_checkpoints/
+*.db
+*.log
+.pytest_cache/
+.streamlit/secrets.toml
