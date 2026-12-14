@@ -1,0 +1,15 @@
+[
+  {"question": "Give me an overview of the server logs.", "expected_tools": ["get_log_summary"]},
+  {"question": "Which service had the highest error rate in the last 24 hours?", "expected_tools": ["get_error_rate_by_service"]},
+  {"question": "What is the error rate of the orders service in the last 6 hours?", "expected_tools": ["get_error_rate_by_service"]},
+  {"question": "Show the latest 5 errors in the payments service.", "expected_tools": ["get_recent_errors"]},
+  {"question": "Show the latest errors in the auth service.", "expected_tools": ["get_recent_errors"]},
+  {"question": "What are the slowest endpoints in the last 24 hours?", "expected_tools": ["get_slowest_endpoints"]},
+  {"question": "Find requests that returned status 404 from the search service.", "expected_tools": ["search_logs"]},
+  {"question": "Show login requests slower than 1000 ms.", "expected_tools": ["search_logs"]},
+  {"question": "Were there any incidents this week?", "expected_tools": ["list_incidents"]},
+  {"question": "How long did the payments incidents last?", "expected_tools": ["list_incidents"]},
+  {"question": "How many total requests are in the logs and what is the overall error rate?", "expected_tools": ["get_log_summary"]},
+  {"question": "What is the weather in Solapur and how much is 500 INR in USD?", "expected_tools": ["get_weather", "convert_currency"]},
+  {"question": "Explain what an HTTP 503 status code means.", "expected_tools": []}
+]
