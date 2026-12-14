@@ -5,3 +5,4 @@ langchain-mcp-adapters
 openai
 python-dotenv
 requests
+streamlit
