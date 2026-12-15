@@ -1,8 +1,9 @@
-mcp
-langchain
-langchain-openai
-langchain-mcp-adapters
-openai
-python-dotenv
-requests
-streamlit
+mcp==1.30.0
+langchain==1.6.0
+langchain-core==1.9.4
+langchain-openai==1.8.9
+langchain-mcp-adapters==0.3.2
+openai==3.68.0
+python-dotenv==1.2.4
+requests==2.34.2
+streamlit==1.68.0
